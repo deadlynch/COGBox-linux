@@ -1,3 +1,8 @@
+> **This is deadlynch's fork, kept only as the base for pull requests.** The native Linux port that lived here
+> (COGBox-linux) is part of the official COGBox since **0.7.2**: get the AppImage from
+> [Shagg88/COGBox releases](https://github.com/Shagg88/COGBox/releases), and send bug reports and pull requests to
+> [Shagg88/COGBox](https://github.com/Shagg88/COGBox). The README below is upstream's.
+
 # Gears of War Native - PC ports of Gears of War, Gears of War 2, Gears of War 3 and Gears of War: Judgment
 
 Hello all, I'm Shagg. These are my personal **native Windows versions** of the four Xbox 360 Gears of War games, made by static
